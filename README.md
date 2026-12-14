@@ -9,18 +9,21 @@ https://github.com/user-attachments/assets/4d5fd884-e656-47e2-9e1b-5abd7f80470f
 
 ## Installation/Configuration
 
-First, clone the repository
+Install [pipx](https://pipx.pypa.io/stable/installation/) using the instructions for your operating system, then clone the repository:
+
 ```
-git clone https://github.com/TopMyster/rayterm/tree/main
+git clone https://github.com/TopMyster/rayterm.git
+cd rayterm
 ```
 
-To install, while in the project location run:
+Install Rayterm from the project directory:
 
 ```bash
-pip3 install .
+pipx install .
+pipx ensurepath
 ```
 
-Once installation is complete, start rayterm by running:
+Open a new terminal (or reload your shell configuration) so the pipx app directory is added to `PATH`. Then start Rayterm:
 
 ```bash
 rt
