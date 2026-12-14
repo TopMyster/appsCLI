@@ -2,8 +2,7 @@
 #### Raycast for the terminal
 
 
-
-https://github.com/user-attachments/assets/4d5fd884-e656-47e2-9e1b-5abd7f80470f
+https://github.com/user-attachments/assets/1258c88c-8020-455a-bbe0-ed8a8ab92bed
 
 
 
